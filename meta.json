@@ -1,0 +1,69 @@
+{
+ "id": "w262",
+ "repo": "bokushojo",
+ "repository": "https://github.com/boku-kai/bokushojo",
+ "title": "卜商帖",
+ "writer": "欧陽詢",
+ "script": "行書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:Ouyang_Xun_Bu_Shang_Tie.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Ouyang_Xun_Bu_Shang_Tie.jpg",
+   "width": 1233,
+   "height": 1758,
+   "license": "Public domain",
+   "artist": "Ouyang Xun",
+   "credit": "http://www.yingbishufa.com/ldbt/pic/4006_1.jpg",
+   "description": "",
+   "date": "557-641"
+  }
+ ],
+ "books": [
+  {
+   "dir": "books/cm-w262",
+   "title": "卜商帖 (Wikimedia Commons)",
+   "source": "https://commons.wikimedia.org/wiki/File:Ouyang_Xun_Bu_Shang_Tie.jpg",
+   "credit": "Wikimedia Commons 「Ouyang Xun Bu Shang Tie.jpg」 Ouyang Xun / Public domain",
+   "frames": [
+    {
+     "file": "books/cm-w262/images/001.jpg",
+     "thumb": "books/cm-w262/thumbs/001.jpg",
+     "page": "001.jpg",
+     "width": 1233,
+     "height": 1758,
+     "rect": [
+      35,
+      25,
+      1180,
+      1710
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 40,
+  "books": [
+   {
+    "book": "卜商帖 (1947 年の複製)",
+    "year": "1947",
+    "source": "https://dl.ndl.go.jp/pid/1140492",
+    "holder": "国立国会図書館",
+    "count": 40,
+    "scripts": {
+     "行書": 40
+    }
+   }
+  ]
+ }
+}
